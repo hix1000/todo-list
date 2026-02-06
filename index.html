@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="js/logic.js"></script>
+    <title> Todo List </title>
+
+</head>
+<body>
+    
+    <p>add task</p>
+    <form id="taskForm">
+
+        <input type="text" id="taskName" placeholder="Task" required>
+        <input type="text" id="assignee" placeholder="Assignee" required>
+        <input type="text" id="dueDate" placeholder="Due date" required>
+
+        <select id="priority" required>
+            <option value="" selected>Select priority</option>
+            <option value="0">Low</option>
+            <option value="1">Medium</option>
+            <option value="2">High</option>
+        </select>
+
+        <button type="submit">Add Task</button>
+
+    </form>
+
+    <p>Check off task</p>
+    <form id="checkForm">
+
+        <select id="taskSelect">
+            <option value="" selected>Select a task</option>
+        </select>
+        <button type="submit">Check Off Task</button>
+
+    </form>
+
+    <p>Remove task</p>
+    <form id="removeForm">
+
+        <select id="taskRemove">
+            <option value="" selected>Select a task</option>
+        </select>
+        <button type="submit">Remove Task</button>
+
+    </form>
+
+    <p> Task List: </p>
+    <ul id="taskList"></ul>
+</body>
+</html>
