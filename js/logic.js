@@ -124,7 +124,6 @@ window.onload = function() {
     let task = todoList.getTask(taskId);
     task.toggleChecked();
 
-    console.log(todoList.tasks);
     form2.reset();
     updateListDetails(todoList);
   };
@@ -138,7 +137,6 @@ window.onload = function() {
     let taskId = document.querySelector("#taskRemove").value;
     todoList.deleteTask(taskId);
 
-    console.log(todoList.tasks);
     form3.reset();
     updateListDetails(todoList);
 
