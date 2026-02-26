@@ -1,6 +1,17 @@
-# todo list
+# Todo List
 
-## tests
+A scheduling program.
+
+## Description
+
+A program that allows a user to input tasks along with associated assignee, due date, and priority, as well as to check off tasks.
+
+## Setup and Installation
+
+Copy the link in the Clone menu of the Code dropdown, run `git clone` with the link.
+Then, open a live server, or click [here](https://hix1000.github.io/todo-list/).
+
+## Tests
 
 - test add task to object foo
     code: 
@@ -10,7 +21,7 @@
     foo.addTask(bar);
     console.log(foo.tasks[bar.id]);
     ```
-    expected result:  `object Task w/ id:1`
+    expected result:  `object Task`
 
 - test delete task from object foo
     code:
@@ -99,3 +110,12 @@
     console.log(foo.isChecked());
     ```
     expected results: `false`, `true`, `false`
+
+## Authors
+
+Mason Alex 
+
+## License
+
+This program is licensed under the GPL License.
+Reference [LICENSE.md](./LICENSE.md) for more details.
